@@ -1,5 +1,26 @@
 # 云上贵财更新记录
 
+## v0.1.2 · 西大门校名石与四季漫游
+
+[进入校园](https://yangdasu.github.io/yunshang-guicai/?v=0.1.2) · [直达西大门校名石](https://yangdasu.github.io/yunshang-guicai/?v=0.1.2#stone) · [对比 v0.1.1 与 v0.1.2](https://github.com/yangdasu/yunshang-guicai/compare/v0.1.1...v0.1.2)
+
+### 西大门
+
+- 从实拍图提取「贵州财经大学」六字笔迹，校正俯拍透视，让红字贴合石面起伏。
+- 重做灰白石纹、右端弧形轮廓、三层石座和六盏地灯。石材与灯具尺寸依据单张实拍估算。
+- 建筑巡游新增「校名石」近景。电脑按 `X` 进入西大门，手机在建筑巡游中选西大门。点「校名石」查看题字，点「看门楼」返回。
+
+### 漫游与通行
+
+- 电脑单击画面后隐藏鼠标指针，移动鼠标即可转向。按 `Esc` 或再次点击恢复指针。手机继续滑动转向。
+- 调整桂香园前的花坛，给车道留出空间。
+- 修正文津报告厅旁人行道与岸线的衔接。
+- 调整文华大台阶的踏步与地面衔接，修正栏杆旁的碰撞范围。
+
+### 四季漫游
+
+[下载 60 秒竖屏宣传片](https://github.com/yangdasu/yunshang-guicai/releases/download/v0.1.2/yunshang-guicai-seasons-0.1.2.mp4)（1080 × 1920，24 帧/秒）。第 5 至 10 秒跟随奶娃走进校园，其余镜头展示四季景色和天气变化。
+
 ## v0.1.1 · 角色与专业相机
 
 [在线体验云上贵财](https://yangdasu.github.io/yunshang-guicai/) · [对比 v0.1.0 与 v0.1.1](https://github.com/yangdasu/yunshang-guicai/compare/v0.1.0...v0.1.1)

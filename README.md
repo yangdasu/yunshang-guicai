@@ -1,12 +1,24 @@
 # 云上贵财 · 贵州财经大学花溪校区
 
-**[进入 3D 校园](https://yangdasu.github.io/yunshang-guicai/)**　·　[v0.1.1 更新明细](CHANGELOG.md)　·　[操作指南](#操作指南)　·　[反馈地图问题](https://github.com/yangdasu/yunshang-guicai/issues/new)
+**[进入 3D 校园](https://yangdasu.github.io/yunshang-guicai/)**　·　[v0.1.2 更新明细](CHANGELOG.md)　·　[操作指南](#操作指南)　·　[反馈地图问题](https://github.com/yangdasu/yunshang-guicai/issues/new)
 
 从西大门出发，沿九曲桥走到湖心亭，或登上东区的大台阶，回头看看山坡上的教学楼。《云上贵财》是一款非官方的校园漫游游戏。用手机或电脑浏览器打开，就能步行、打卡，也能用无人机拍下四季里的花溪校区。
 
 [![从空中看东区文华楼、半圆广场和两段大台阶](docs/wenhua.jpg)](https://yangdasu.github.io/yunshang-guicai/)
 
-## v0.1.1 · 三款角色与专业相机
+## v0.1.2 · 西大门校名石
+
+面朝西大门，顺着右侧门廊走到尽头，就能看到刻有「贵州财经大学」的校名石。按 `X` 或在「建筑巡游」中选西大门，点「校名石」就能[近看六个红字](https://yangdasu.github.io/yunshang-guicai/?v=0.1.2#stone)。题字取自校门实拍，石材轮廓和灯具尺寸依据照片估算。
+
+[![游戏里的西大门校名石与六盏地灯](docs/stone.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.2#stone)
+
+## 四季漫游 · 60 秒竖屏宣传片
+
+跟着奶娃走进春天的校园，再从空中看夏雨、秋色和冬雪。[下载 1080 × 1920 宣传片](https://github.com/yangdasu/yunshang-guicai/releases/download/v0.1.2/yunshang-guicai-seasons-0.1.2.mp4)（MP4，约 100 MB）。
+
+[![四季漫游实机分镜，点击下载视频](docs/trailer.jpg)](https://github.com/yangdasu/yunshang-guicai/releases/download/v0.1.2/yunshang-guicai-seasons-0.1.2.mp4)
+
+## 角色与专业相机
 
 第一次进入校园，奶娃会站在西大门前。点「角色」或按 `R`，可换成工作奶娃或豆姐。浏览器会记住你的选择。
 
@@ -16,7 +28,7 @@
 
 ![无人机专业相机的取景网格、焦距、画幅和曝光补偿](docs/camera.jpg)
 
-[查看完整更新明细](CHANGELOG.md) · [下载 v0.1.1](https://github.com/yangdasu/yunshang-guicai/releases/tag/v0.1.1)
+[查看完整更新明细](CHANGELOG.md) · [下载 v0.1.2](https://github.com/yangdasu/yunshang-guicai/releases/tag/v0.1.2)
 
 ## 第一次来，去哪儿逛？
 
@@ -32,10 +44,10 @@
 
 | 电脑操作 | 按键 |
 | --- | --- |
-| 移动、加速、转动镜头 | `W A S D`、按住 `Shift`、鼠标拖动 |
+| 移动、加速、转动镜头 | `W A S D`、按住 `Shift`、单击画面后移动鼠标，按 Esc 或再点一下释放光标 |
 | 地图搜索、步行打卡 | `M`、`E` |
 | 切换角色、切换第一与第三人称 | `R`、`C` |
-| 建筑巡游、全校地形 | `V`、`G` |
+| 建筑巡游、西大门、全校地形 | `V`、`X`、`G` |
 | 无人机起飞或返回 | `B` |
 | 上升、下降、切换俯拍 | `E`、`Q`、`F` |
 | 调整四季、天气和时间 | `T` |
