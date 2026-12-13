@@ -1,16 +1,26 @@
 # 云上贵财 · 贵州财经大学花溪校区
 
-**[进入 3D 校园](https://yangdasu.github.io/yunshang-guicai/)**　·　[v0.1.2 更新明细](CHANGELOG.md)　·　[操作指南](#操作指南)　·　[反馈地图问题](https://github.com/yangdasu/yunshang-guicai/issues/new)
+**[进入 3D 校园](https://yangdasu.github.io/yunshang-guicai/?v=0.1.3)**　·　[v0.1.3 更新明细](CHANGELOG.md)　·　[操作指南](#操作指南)　·　[反馈地图问题](https://github.com/yangdasu/yunshang-guicai/issues/new)
 
 从西大门出发，沿九曲桥走到湖心亭，或登上东区的大台阶，回头看看山坡上的教学楼。《云上贵财》是一款非官方的校园漫游游戏。用手机或电脑浏览器打开，就能步行、打卡，也能用无人机拍下四季里的花溪校区。
 
 [![从空中看东区文华楼、半圆广场和两段大台阶](docs/wenhua.jpg)](https://yangdasu.github.io/yunshang-guicai/)
 
-## v0.1.2 · 西大门校名石
+## v0.1.3 · 从全校地形看到进学楼门前
 
-面朝西大门，顺着右侧门廊走到尽头，就能看到刻有「贵州财经大学」的校名石。按 `X` 或在「建筑巡游」中选西大门，点「校名石」就能[近看六个红字](https://yangdasu.github.io/yunshang-guicai/?v=0.1.2#stone)。题字取自校门实拍，石材轮廓和灯具尺寸依据照片估算。
+按 `G` 打开全校地形，把鼠标移到想看的楼上滚动滚轮，最多可放大 24 倍。手机上点「全校地形」，用双指缩放、单指拖动。点「地图」再选「大图」，可收起地点列表，把地图放大到 16 倍。点百分比即可复位。
 
-[![游戏里的西大门校名石与六盏地灯](docs/stone.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.2#stone)
+想看看这次修好的进学楼？在地图上选「西区」，点击 **53** 号到门前，或[从空中看进学楼](https://yangdasu.github.io/yunshang-guicai/?v=0.1.3#jinxue)。切换到地面视角，就能看到玻璃雨棚下的入口。
+
+[![进学楼的弧形屋顶、低连廊与玻璃雨棚](docs/jinxue.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.3#jinxue)
+
+本版还更新了奶娃模型、修德楼、逸夫艺术楼、东西区教学楼、宿舍和体育场地。[查看更新明细](CHANGELOG.md) · [下载 v0.1.3](https://github.com/yangdasu/yunshang-guicai/releases/tag/v0.1.3)
+
+## 西大门校名石
+
+面朝西大门，顺着右侧门廊走到尽头，就能看到刻有「贵州财经大学」的校名石。按 `X` 或在「建筑巡游」中选西大门，点「校名石」就能[近看六个红字](https://yangdasu.github.io/yunshang-guicai/?v=0.1.3#stone)。题字取自校门实拍，石材轮廓和灯具尺寸依据照片估算。
+
+[![游戏里的西大门校名石与六盏地灯](docs/stone.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.3#stone)
 
 ## 四季漫游 · 60 秒竖屏宣传片
 
@@ -27,8 +37,6 @@
 点相机图标或按 `O` 进入专业取景。想拍校园全景，可以用 14 mm 广角和 16:9 横幅。想拍竖屏人像，可以切换到 9:16，点「显示角色」，再用滑条调整焦距。曝光补偿可在 ±3 EV 之间微调。点快门即可保存长边 2400 像素的照片。
 
 ![无人机专业相机的取景网格、焦距、画幅和曝光补偿](docs/camera.jpg)
-
-[查看完整更新明细](CHANGELOG.md) · [下载 v0.1.2](https://github.com/yangdasu/yunshang-guicai/releases/tag/v0.1.2)
 
 ## 第一次来，去哪儿逛？
 
@@ -48,6 +56,8 @@
 | 地图搜索、步行打卡 | `M`、`E` |
 | 切换角色、切换第一与第三人称 | `R`、`C` |
 | 建筑巡游、西大门、全校地形 | `V`、`X`、`G` |
+| 地形与地图缩放、平移、复位 | 滚轮或 `+` / `-`、拖动、`0` |
+| 全景旋转、切换俯视 | 按住 `Shift` 拖动、`F` |
 | 无人机起飞或返回 | `B` |
 | 上升、下降、切换俯拍 | `E`、`Q`、`F` |
 | 调整四季、天气和时间 | `T` |
