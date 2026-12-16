@@ -777,6 +777,15 @@ img,svg,canvas{-webkit-user-drag:none}
 #view,#stick,#lift button,#tennis,#sprint{touch-action:none}
 #q,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 a[href]{-webkit-touch-callout:default}
+#flightMenu #track[aria-pressed=true],#flightMenu #track[data-picking]{background:#ffdf8a;color:#153853}
+#trackMark{position:fixed;pointer-events:none;transform:translate(-50%,-50%);width:30px;height:30px;border:2px solid #ffdc72;border-radius:50%;box-shadow:0 0 0 1px #18220b66,inset 0 0 0 1px #18220b66}
+#trackMark:after{content:'';position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#ffdc72;width:4px;height:4px;border-radius:50%}
+body:has(#trackMark:not([hidden])) #aim{display:none}
+.flying #toast{pointer-events:none;top:36%;max-width:92vw;white-space:normal;text-align:center;padding:9px 14px;font-size:13px}
+#camTrack{white-space:nowrap}
+@media(max-width:465px){.flying #camTop b{display:none}.flying #camTop{gap:4px;padding-inline:4px}.flying #camTop button{padding-inline:5px;white-space:nowrap}.flying #camAir{font-size:11px;white-space:nowrap}}
+@media(max-width:350px){.flying #camAir{font-size:10px}.flying #camTop{gap:2px}.flying #camTop button{padding-inline:3px}}
+@media(max-height:490px) and (max-width:690px){#flightMenu button{padding-inline:8px}#flightMenu{gap:5px}}
 </style>
 <body class="opening">
 <main id="startMenu" aria-label="云上贵财主菜单">
@@ -823,7 +832,8 @@ a[href]{-webkit-touch-callout:default}
 <button id="launch" title="从当前位置起飞 (B)"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8"><circle cx="5" cy="5" r="3.5"/><circle cx="19" cy="5" r="3.5"/><circle cx="5" cy="19" r="3.5"/><circle cx="19" cy="19" r="3.5"/><path d="M5 5L19 19M5 19L19 5"/><rect x="9" y="8" width="6" height="8" rx="2" fill="currentColor"/></svg>无人机 <kbd>B</kbd></button>
 <div class="flight glass" id="instrument"><span id="bearing"></span><span id="height"></span><span id="range"></span></div>
 <div class="flight" id="aim"></div>
-<div class="flight" id="flightMenu"><button class="glass" id="returnHome">返回步行 <kbd>Esc</kbd></button><button id="proFlight" class="glass">专业相机 <kbd>O</kbd></button><button class="glass" id="gimbal"><span>垂直俯拍</span><kbd>F</kbd></button></div>
+<div id="trackMark" hidden aria-hidden="true"></div>
+<div class="flight" id="flightMenu"><button class="glass" id="returnHome">返回步行 <kbd>Esc</kbd></button><button id="proFlight" class="glass">专业相机 <kbd>O</kbd></button><button class="glass" id="track" aria-pressed="false"><span>目标跟踪</span><kbd>L</kbd></button><button class="glass" id="gimbal"><span>垂直俯拍</span><kbd>F</kbd></button></div>
 <div class="flight" id="lift"><button class="glass" id="rise" title="按住上升 (E)"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 17L12 9L20 17M4 10L12 2L20 10"/></svg>上升</button><button class="glass" id="sink" title="按住下降 (Q)"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 7L12 15L20 7M4 14L12 22L20 14"/></svg>下降</button></div>
 <div class="flight glass" id="flightKeys"><span><kbd>WASD</kbd> 平移</span><span><kbd>E</kbd> 升 <kbd>Q</kbd> 降</span><span><kbd>Shift</kbd> 加速</span><span id="flightLook">点击画面转向 · 滚轮变焦</span><span><kbd>P</kbd> 拍照</span></div>
 <section id="viewInfo"><div class="viewtext"><span id="vname"></span><span id="vnum"></span><span id="vdesc"></span><div id="sources"><a href="https://www.gufe.edu.cn/info/1179/2046.htm" target="_blank" rel="noopener">校方实拍 ↗</a><a href="https://www.vrqjcs.com/p/6d2644a7b3d54513" target="_blank" rel="noopener">校园全景 ↗</a></div></div><button id="prev" aria-label="上一处">‹</button><button id="nextView" aria-label="下一处">›</button><button id="viewZoomOut" class="zoomctl" hidden aria-label="缩小全景">−</button><button id="viewZoomReset" class="zoomctl" hidden aria-label="重置全景缩放">100%</button><button id="viewZoomIn" class="zoomctl" hidden aria-label="放大全景">＋</button><button id="mode"></button><button id="terrainMap">地图</button><button id="stoneView" hidden>校名石</button><button id="slope" hidden>到坡脚</button><button id="land">到楼前</button><button id="leave">退出巡游</button></section>
@@ -838,7 +848,7 @@ a[href]{-webkit-touch-callout:default}
  <div id="camTop">
   <button id="camExit" title="退出相机 (Esc)" aria-label="退出相机">×</button>
   <b>PRO</b><strong id="camSource"></strong><span id="camAir"></span>
-  <button id="camActor"></button><button id="camPitch"></button>
+  <button id="camActor"></button><button id="camTrack" hidden aria-pressed="false">跟踪</button><button id="camPitch"></button>
   <button id="camGrid" title="三分构图线" aria-label="构图网格"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2V22 M16 2V22 M2 8H22 M2 16H22"/></svg></button>
   <button id="camReset">重置</button>
  </div>
@@ -888,4 +898,4 @@ a[href]{-webkit-touch-callout:default}
   <div id="playStage" hidden></div>
  </div>
 </section>
-<script src="./game.js?v=0.1.5-flight1" defer onerror="document.getElementById('resource').textContent='加载失败，请刷新重试'"></script></body></html>
+<script src="./game.js?v=0.1.5-track1" defer onerror="document.getElementById('resource').textContent='加载失败，请刷新重试'"></script></body></html>
