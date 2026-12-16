@@ -771,6 +771,12 @@ body:has(#action:not([hidden])) #playPrompt{bottom:calc(10% + 68px)}
  [data-game=lunch] .challengeKeys svg{width:28px;height:28px}
 }
 @media(max-width:365px){#playTop button{padding-inline:7px}#playTop{gap:4px}#playInfo{padding-inline:7px}#playStatus{font-size:11px}}
+/* A stationary finger controls the game. Keep native editing in map search. */
+html,body,body *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg,canvas{-webkit-user-drag:none}
+#view,#stick,#lift button,#tennis,#sprint{touch-action:none}
+#q,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+a[href]{-webkit-touch-callout:default}
 </style>
 <body class="opening">
 <main id="startMenu" aria-label="云上贵财主菜单">
@@ -882,4 +888,4 @@ body:has(#action:not([hidden])) #playPrompt{bottom:calc(10% + 68px)}
   <div id="playStage" hidden></div>
  </div>
 </section>
-<script src="./game.js?v=0.1.5" defer onerror="document.getElementById('resource').textContent='加载失败，请刷新重试'"></script></body></html>
+<script src="./game.js?v=0.1.5-touch1" defer onerror="document.getElementById('resource').textContent='加载失败，请刷新重试'"></script></body></html>
