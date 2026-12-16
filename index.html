@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="version" content="0.1.4"><title>云上贵财 · 花溪校区</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="version" content="0.1.5"><title>云上贵财 · 花溪校区</title>
 <link rel="icon" href="data:,"><meta name="robots" content="noindex"><link rel="preload" as="image" crossorigin="anonymous" href="./day.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./dusk.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./grass.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./stone.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./deck.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./road.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./cement.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./brick.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./bark.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./normal.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./slabNormal.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./leaves.webp"><link rel="preload" as="image" crossorigin="anonymous" href="./leafmask.webp"><style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:#95d8fa;font:15px "PingFang SC","Microsoft YaHei",sans-serif;color:white;user-select:none;overflow:hidden;touch-action:none}button{font:inherit;cursor:pointer;color:inherit;display:flex;align-items:center;justify-content:center;gap:8px;border:0;background:none;padding:0;transition:background-color .18s,transform .18s}button:hover{transform:translateY(-2px)}button:active{transform:scale(.97)}svg{height:22px;width:22px;flex-shrink:0}#view,.shade,#overlay{position:fixed;inset:0;width:100%;height:100%}#view{cursor:crosshair}html.looking #view{cursor:none}.shade{background:linear-gradient(#07274a35,transparent 22%,transparent 76%,#10294650);pointer-events:none}header,#tools,#mini,#keys,#action,#toast,#stick,#sprint{position:fixed}header{left:32px;top:27px;text-shadow:0 2px 9px #224a6f50}h1{display:flex;align-items:center;gap:11px;font:900 32px "Songti SC","STSong",serif;margin:0;letter-spacing:4px}h1 img{width:48px;height:48px;flex:none;border-radius:50%;background:#a52b29;box-shadow:0 2px 7px #18345245}#here{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:550;margin:7px 0 0 4px;letter-spacing:1.2px}#here svg{height:16px;width:16px}
 #tools{top:30px;right:32px;display:flex;gap:10px}.glass,#tools button,#keys,#toast,#sprint{border:1px solid #ffffff63;border-radius:40px;background:#173657ad;box-shadow:0 4px 16px #123d5a19;backdrop-filter:blur(15px)}#tools button{height:45px;min-width:45px}#tools button:hover{background:#143654e8}#tools #clock{padding:0 16px;font-weight:600;font-variant-numeric:tabular-nums}#clock svg{color:#ffdc89}
@@ -7,8 +7,8 @@
 #action{left:50%;bottom:calc(10% + 8px);translate:-50% 0;padding:12px 21px;border-radius:28px;background:#ffdf8a;color:#193951;font-weight:700;box-shadow:0 5px 16px #64320e39;white-space:nowrap}#action kbd{border-color:#14365378}#toast{top:17%;left:50%;transform:translateX(-50%);padding:11px 24px;white-space:nowrap}
 [hidden]{display:none!important}#overlay{display:grid;place-items:center;background:#0a253961;backdrop-filter:blur(6px);padding:18px;z-index:3}article{width:min(100%,490px);max-height:95dvh;overflow:auto;touch-action:pan-y;background:#fffdf5;color:#18364a;border-radius:25px;padding:27px;box-shadow:0 15px 50px #00284136}article>div:first-child{display:flex;justify-content:space-between;align-items:center}h2{margin:0;font-size:23px;letter-spacing:1.5px}#close{background:#e9eeeb;border-radius:20px;width:34px;height:34px}p{line-height:1.85;margin:14px 0;color:#48606d}small{color:#54707c;font-size:13px}#big{width:100%;border-radius:15px;margin:15px 0 6px;cursor:pointer}.row{width:100%;justify-content:start;gap:12px;padding:12px 4px;border-bottom:1px solid #e3e6dd}.row:hover{color:#11786a}.row i{font:600 12px Arial;display:grid;place-items:center;border-radius:50%;background:#e5ede7;color:#43645a;height:26px;width:26px}.row span{font-size:13px;margin-left:auto;color:#54707c}.primary{width:100%;padding:13px;background:#194358;color:#fff;border-radius:14px;margin-top:16px}#stick,#sprint{display:none}
 @media(max-width:990px){#keys{gap:10px;font-size:12px;padding:10px}#keys span:last-child{display:none}#mini{width:126px}}
-@media(pointer:coarse),(max-width:740px){#keys,#action kbd{display:none}header{left:16px;top:18px}h1{font-size:22px;gap:7px;letter-spacing:2px}h1 img{width:34px;height:34px}#here{font-size:11px;margin:3px 0 0}#tools{top:16px;right:13px;gap:5px}#tools button{height:36px;min-width:36px}#tools #clock{padding:0 10px;font-size:12px;gap:5px}#tools svg{width:18px}#mini{left:16px;top:90px;bottom:auto;width:98px;border-width:2px}#mini span{width:29px;height:29px}#mini svg{width:15px}#stick,#sprint{display:grid;place-items:center;border-radius:100%;bottom:30px}#stick{left:22px;width:108px;height:108px;border:2px solid #ffffff88;background:#12335455}#knob{width:44px;height:44px;border-radius:50%;background:#ffffffe0}#sprint{right:23px;bottom:92px;width:55px;height:55px;font-size:13px}#sprint.active{background:#fcce64;color:#173448}#action{bottom:19%;font-size:14px;padding:10px 15px}article{padding:21px}}
-@media(max-height:490px){#mini{width:77px;top:78px}#stick{width:89px;height:89px;bottom:15px}#action{bottom:6%}#sprint{bottom:72px}}
+@media(pointer:coarse),(max-width:740px){#keys,#action kbd{display:none}header{left:16px;top:18px}h1{font-size:22px;gap:7px;letter-spacing:2px}h1 img{width:34px;height:34px}#here{font-size:11px;margin:3px 0 0}#tools{top:16px;right:13px;gap:5px}#tools button{height:36px;min-width:36px}#tools #clock{padding:0 10px;font-size:12px;gap:5px}#tools svg{width:18px}#mini{left:16px;top:90px;bottom:auto;width:98px;border-width:2px}#mini span{width:29px;height:29px}#mini svg{width:15px}#stick,#sprint{display:grid;place-items:center;border-radius:100%}#stick{width:108px;height:108px;border:2px solid #ffffff88;background:#12335455}#knob{width:44px;height:44px;border-radius:50%;background:#ffffffe0}#sprint{right:23px;bottom:92px;width:55px;height:55px;font-size:13px}#sprint.active{background:#fcce64;color:#173448}#action{bottom:19%;font-size:14px;padding:10px 15px}article{padding:21px}}
+@media(max-height:490px){#mini{width:77px;top:78px}#stick{width:89px;height:89px}#action{bottom:6%}#sprint{bottom:72px}}
 #layout{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:20px}.atlas article{width:min(100%,1100px)}.zones,#filters{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0}.zones button,#filters button{padding:6px 10px;border-radius:13px;color:#375867;background:#e9eeea;font-size:13px}.zones button.sel,#filters button.sel{background:#174e55;color:white}#q{font:inherit;user-select:text;background:white;border:1px solid #b8ceca;padding:11px 13px;width:100%;border-radius:12px;color:#254450}.mapwrap{text-align:center;align-self:start}.mapwrap #big{display:block;margin:0 auto 5px;width:auto;max-width:100%;max-height:62vh}.atlas #list{height:calc(62vh - 100px);min-height:145px;overflow:auto;overscroll-behavior:contain;touch-action:pan-y}.row div{text-align:left}.row small{display:block;font-size:11px;margin-top:2px}.row{padding:9px 2px}.row i{flex-shrink:0}#here{max-width:48vw}
 @media(max-width:760px){#layout{display:block}.mapwrap #big{max-height:33vh}.finder{margin-top:9px}#q{font-size:16px}.atlas #list{height:23vh}.atlas article{padding:16px}.mapwrap small{font-size:11px}.zones button,#filters button{font-size:12px;padding:5px 8px}}
 #tour{position:fixed;top:93px;right:32px;color:white;font-weight:550;font-size:14px;line-height:1;padding:10px 15px;background:#183958ce;border-radius:30px;border:1px solid #ffffff75;box-shadow:0 4px 17px #18395825}#tour svg{width:18px;height:18px}
@@ -153,7 +153,7 @@
 #camShutter{width:74px;height:74px;border-radius:50%;background:#fff;border:4px solid white;box-shadow:inset 0 0 0 4px #12181f}
 #camShutter:active{background:var(--gold)}
 .shooting #lift{bottom:calc(50% - 40px);right:12px;z-index:1}
-.shooting #stick{left:12px;bottom:calc(50% - 40px);z-index:1}
+.shooting #stick{bottom:calc(50% - 40px);z-index:1}
 @media(max-width:820px),(pointer:coarse){
  #camTop{padding:0 9px;gap:7px;font-size:12px}
  #camTop button{padding:0 7px}
@@ -188,7 +188,7 @@
  #camStops{gap:1px;flex-wrap:wrap;margin:4px 0}
  #camStops button{font-size:11px;min-width:29px;height:32px}
  #camShutter{width:56px;height:56px}
- .shooting #stick,.shooting #lift{bottom:12px}
+ .shooting #lift{bottom:12px}
  .shooting #lift{right:266px}
 }
 #proFlight{color:#ffdf95}
@@ -298,7 +298,7 @@ body.opening{background:#0c2223}
 @media(max-aspect-ratio:1/1){
  #startMenu{--left:max(5vw,env(safe-area-inset-left));--right:max(5vw,env(safe-area-inset-right));--bottom:max(3.5dvh,env(safe-area-inset-bottom));
  background:linear-gradient(90deg,#081c1dbd,#0b21211a 48%,transparent 63%),linear-gradient(0deg,#06191bf7 0%,#081b1c82 24%,transparent 43%,transparent 78%,#03171fad)}
- #startMenu nav{font-size:min(7.45vw,5.7dvh);top:auto;bottom:calc(var(--bottom) + max(10.5dvh,67px));transform:none}
+ #startMenu nav{font-size:min(7.45vw,5.7dvh);top:auto;bottom:calc(var(--bottom) + max(10.5dvh,86px));transform:none}
  .brand div{font-size:min(7.5vw,6dvh)}
  .brand b{font-size:min(2.64vw,2dvh)}
  #profile{font-size:clamp(12px,2.3vw,18px)}
@@ -401,6 +401,376 @@ body.opening{background:#0c2223}
 #action:hover{background:#ffe9ac}
 #next{background:#184449}
 @media(max-width:490px){#action{bottom:max(162px,19%);font-size:13px}}
+#version{white-space:nowrap}
+#version .byline{font-weight:500;color:#cfdbd6;margin-left:.65em}
+#version .byline b{font:700 1.05em Arial,sans-serif;color:var(--lime);margin-left:.32em}
+@media(max-aspect-ratio:1/1),(max-width:720px){
+ #version{display:grid;grid-template-columns:auto auto;row-gap:2px;text-align:left;padding:3px 0}
+ #version:before{display:none}
+ #version .byline{grid-column:1/-1;margin:0}
+}
+.producer{display:flex;gap:12px;align-items:baseline;padding:12px 16px;margin-top:16px;border-radius:10px;background:#e7f0e8;color:#275849;font-size:14px}
+.producer strong{font:700 19px Arial,sans-serif}
+body.fishing>:not(#view):not(#fishUI){display:none!important}
+body:is(.opening,.flying,.indoors,.shooting,.observing) #fishPrompt,body:has(#overlay:not([hidden]),#climate:not([hidden])) #fishPrompt{display:none!important}
+#fishPrompt,#fishAction,#racePrompt{font-weight:700;color:#123c42;background:#ffdd8a;white-space:nowrap;border-radius:40px;box-shadow:0 4px 18px #0f343635}
+#fishPrompt{position:fixed;left:50%;translate:-50% 0;bottom:18%;padding:13px 20px}
+#fishUI{position:fixed;inset:0;background:linear-gradient(#07273465,transparent 24%,transparent 65%,#082e39a8);padding:max(24px,env(safe-area-inset-top)) max(28px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left));display:flex;flex-direction:column;justify-content:space-between;align-items:center;z-index:6}
+#fishTop{width:100%;display:flex;align-items:flex-start;justify-content:space-between}
+#fishPlace,#fishExit,#fishDock{background:#082f39e6;backdrop-filter:blur(14px);border:1px solid #ffffff42;box-shadow:0 8px 30px #04253622}
+#fishPlace{border-radius:19px;padding:14px 20px;line-height:1.5}
+#fishPlace b{font-size:21px;letter-spacing:2px;display:flex;align-items:center;gap:10px}
+#fishPlace svg{width:30px;height:30px;color:#ffdc8b}
+#fishSpot{font-size:14px;letter-spacing:1px;color:#ffdc8b}
+#fishRecord{font-size:13px;color:#d5eee9;margin-top:4px;white-space:pre;font-variant-numeric:tabular-nums}
+#fishExit{border-radius:28px;min-height:44px;padding:0 18px}
+#fishDock{position:relative;display:flex;align-items:center;gap:28px;border-radius:25px;padding:17px 18px 17px 24px;max-width:100%;overflow:hidden}
+#fishStatus{font-size:23px;font-weight:700;letter-spacing:1px}
+#fishHint{font-size:14px;color:#cee7e3;margin-top:5px}
+#fishAction{min-width:157px;height:55px;font-size:18px;padding:0 16px;touch-action:manipulation}
+#fishAction:disabled{opacity:.72}
+#fishAction kbd,#fishPrompt kbd{border-color:#123c4266}
+#fishMeter{display:none;position:absolute;left:0;bottom:0;width:100%;height:6px;background:#ffb560;transform-origin:left}
+#fishUI[data-state=bite] #fishMeter{display:block}
+#fishUI[data-state=bite]::before{content:'!';position:absolute;left:50%;top:48%;translate:-50% -50%;width:32px;height:32px;text-align:center;border-radius:50%;background:#ff763b;color:white;border:2px solid #fff9dc;font:900 26px/32px Arial;box-shadow:0 2px 10px #00303380}
+#fishUI[data-state=bite] #fishAction{background:#ff804c;color:#201709}
+#fishUI:is([data-state=bite],[data-state=caught]) #fishStatus{color:#ffda83}
+@media(pointer:coarse),(max-width:660px){#fishUI kbd,#fishPrompt kbd{display:none}}
+@media(max-width:660px),(max-height:500px){
+ #fishUI{padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+ #fishPlace{padding:9px 13px;border-radius:16px}#fishPlace b{font-size:17px;gap:6px}
+ #fishPlace svg{width:23px;height:23px}#fishRecord{font-size:12px;margin-top:2px}
+ #fishExit{padding:0 13px;font-size:14px}
+ #fishStatus{font-size:18px}#fishHint{font-size:12px;margin-top:3px}
+ #fishDock{padding:11px 12px 11px 16px;gap:12px;border-radius:18px}
+ #fishAction{min-width:94px;min-height:46px;height:auto;font-size:16px;padding:0 9px}
+}
+@media(max-width:520px){
+ #fishDock{width:100%;flex-direction:column;text-align:center;padding:16px;gap:13px}
+ #fishAction{width:100%;height:50px;font-size:18px}
+ #fishPrompt{bottom:30%;font-size:14px}
+}
+#funButton{position:fixed;top:128px;left:32px;color:#143d3f;box-shadow:0 3px 14px #123d5a33;background:#e1f6dd;font-weight:650;padding:11px 15px;border-radius:24px;font-size:14px;white-space:nowrap}
+#funButton.canStamp{background:#ffdd86}#funButton kbd{border-color:#16363966}
+:is(.observing,.flying,.shooting) #funButton{display:none}
+#funTabs{display:flex;padding:4px;background:#e4ece4;border-radius:14px;margin:18px 0 12px}
+#funTabs button{flex:1;font-size:14px;padding:10px 0;border-radius:11px;white-space:nowrap}
+#funTabs [aria-pressed=true]{background:#184b4b;color:white}
+#funPage p{font-size:14px;line-height:1.6}
+#funPage .primary{background:#175354;font-weight:600}
+#trackArt{height:148px;border-radius:16px;background:linear-gradient(122deg,#113c42,#1f766d);position:relative;overflow:hidden;padding:23px;color:#fff8e2}
+#trackArt:before{content:'';position:absolute;right:-48px;bottom:-96px;width:212px;height:160px;rotate:-25deg;border:3px solid #fff0ca;border-radius:100px;box-shadow:0 0 0 15px #cb5842,0 0 0 17px #fff0ca,0 0 0 32px #cb5842,0 0 0 34px #fff0ca,0 0 0 49px #cb5842,0 0 0 52px #fff0ca}
+#trackArt b{font:italic 900 41px sans-serif;display:block;color:#ffda85;letter-spacing:3px;margin-top:7px;position:relative;text-shadow:1px 2px 10px #162f3a66}
+#trackArt span{position:absolute;right:46px;bottom:0;color:#ffda59;font-size:74px;rotate:12deg;text-shadow:0 5px #e28522}
+#seals{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#seals button{padding:12px 0 8px;flex-direction:column;background:#edf0e7;gap:5px;font-weight:600;border-radius:14px;font-size:13px}
+#seals small{font-size:11px;font-weight:400}
+.seal{display:grid;place-items:center;width:56px;height:56px;border:3px double currentColor;border-radius:50%;rotate:-9deg;outline:1px dashed currentColor;outline-offset:-7px;margin-bottom:5px}
+.seal svg{width:30px;height:30px}
+#seals .inked{background:#f7ecd8}
+#seals button:not(.inked) .seal,.fishEntry:not(.lit) svg{filter:grayscale(1);opacity:.46}
+@keyframes ink{from{transform:scale(1.42);opacity:.3}to{transform:scale(1)}}
+.newStamp .seal{animation:ink .4s ease-out}
+.fishEntry{display:flex;gap:10px;align-items:center;height:55px;border-bottom:1px solid #dde6db}
+.fishEntry svg{width:58px;height:36px}.fishEntry span{margin-left:auto;font-size:13px;color:#4b696c}
+body.racing>:not(#view):not(#raceUI){display:none!important}
+#raceUI{position:fixed;inset:0;display:flex;align-items:center;justify-content:space-between;flex-direction:column;padding:max(22px,env(safe-area-inset-top)) max(26px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(26px,env(safe-area-inset-left));background:linear-gradient(#08273269,transparent 26%,transparent 65%,#0a1d304d)}
+#raceTop,#raceKeys{display:flex;align-items:center;width:100%;gap:12px}
+#raceTop button,#raceCard,#raceKeys button,#raceScore{background:#0b333dec;border:1px solid #ffffff60;box-shadow:0 5px 17px #10293137;backdrop-filter:blur(10px);border-radius:23px}
+#raceScore{margin-right:auto;overflow:hidden;font:700 18px Arial;padding:13px 22px;position:relative}
+#raceStars{color:#ffdc71;margin-left:18px}
+#raceBar{position:absolute;left:0;bottom:0;width:100%;height:5px;background:#ffda70;transform-origin:left}
+#raceTop button{height:46px;padding:0 17px}
+#raceCard{text-align:center;padding:18px 28px;width:min(100%,435px)}
+#raceTitle{font-size:23px;color:#ffdf89}
+#raceTip{font-size:14px;color:#e3efed;margin:8px 0}
+#raceBest{font-size:13px;color:#d1ebe1}
+#raceStart,#raceKeys #raceUp{background:#ffdb71;color:#123843;font-size:17px;font-weight:bold}
+#raceStart{width:100%;height:46px;border-radius:25px;margin-top:12px}
+#raceCue{position:absolute;top:24%;font:bold 32px sans-serif;color:#fff6be;text-shadow:0 2px 7px #001f31}
+#raceUI[data-mode=count] #raceCue{top:30%;font-size:80px}
+#raceKeys button{width:86px;height:68px;font-weight:bold;font-size:22px;touch-action:manipulation}
+#raceKeys #raceUp{margin-left:auto;width:144px}
+@media(pointer:coarse),(max-width:740px){
+ #funButton{left:16px;top:203px;font-size:12px;padding:10px 13px}
+ .indoors #funButton{top:91px}
+ #funButton kbd,#raceUI kbd{display:none}
+}
+@media(max-height:490px) and (orientation:landscape){
+ #funButton{left:108px;top:88px}
+ .indoors #funButton{top:90px;left:16px}
+ #raceCard{padding:10px 18px}#raceTip{margin:4px 0}#raceStart{margin-top:6px}
+}
+@media(max-width:580px),(max-height:490px){
+ #raceUI{padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+ #raceScore{font-size:14px;padding:13px}#raceStars{margin-left:9px}
+ #raceTop{gap:6px}#raceTop button{padding:0 12px;font-size:13px;height:42px}
+ #raceCard{padding:14px}#raceTitle{font-size:20px}#raceCue{font-size:25px}
+ #raceKeys button{width:60px;height:58px}#raceKeys #raceUp{width:96px}
+}
+@media(max-width:410px){
+ #seals{gap:5px}#seals button{font-size:11px}#funTabs button{font-size:12px}
+ .seal{width:47px;height:47px}.seal svg{width:25px;height:25px}
+ #trackArt:before{right:-96px}#trackArt span{right:20px;font-size:56px}
+ .fishEntry{gap:5px}.fishEntry svg{width:44px}.fishEntry span{font-size:11px}
+}
+#seals button:disabled{cursor:default;transform:none}
+#racePrompt{position:fixed;bottom:16%;left:50%;translate:-50% 0;padding:13px 19px}
+#raceStart kbd,#raceUp kbd,#racePrompt kbd{border-color:#14365378}
+:is(.indoors,.observing,.flying,.shooting) :is(#racePrompt,#funButton),:is(.observing,.flying) #gameSettings,body:has(#overlay:not([hidden]),#climate:not([hidden])) :is(#racePrompt,#funButton){display:none!important}
+#pauseMenu{margin-top:18px;display:grid;gap:12px}
+#pauseMenu button{border-radius:14px;font-weight:600;min-height:46px;margin:0}
+#saveStatus{display:grid;gap:5px;color:#145951;background:#e4f1e8;border-radius:14px;padding:14px 16px}
+#saveStatus small{line-height:1.55}
+#pauseOptions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#pauseOptions button{background:#eaf0ef}
+#pauseMenu #toMenu{border:1px solid #aec5bf;background:#fffdf5;color:#154942}
+#pauseMenu #resumePlay{background:#15564f}
+@media(pointer:coarse),(max-width:740px){#racePrompt{font-size:14px;bottom:21%;padding:11px 16px}#racePrompt kbd{display:none}}
+@media(max-height:490px) and (orientation:landscape){#racePrompt{bottom:8%}#pauseMenu{gap:7px;margin-top:8px}#pauseMenu button{min-height:38px}#saveStatus{padding:7px 12px}}
+@media(pointer:fine){
+ :is(#racePrompt,#fishPrompt,#funButton,#fishAction,#raceStart,#raceUp,#action) kbd{display:inline-flex;align-items:center;justify-content:center}
+}
+body.playing>:not(#view):not(#playUI){display:none!important}
+:is(.opening,.observing,.indoors,.flying,.shooting) #playPrompt,body:has(#climate:not([hidden]),#overlay:not([hidden])) #playPrompt{display:none!important}
+#playPrompt{position:fixed;left:50%;translate:-50% 0;bottom:17%;padding:13px 20px;border-radius:30px;box-shadow:0 5px 14px #0c263c44}
+body:has(#action:not([hidden])) #playPrompt{bottom:calc(10% + 68px)}
+#playUI{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));background:linear-gradient(#092c4070,transparent 26%,transparent 63%,#09273c8c)}
+#playUI:not([data-game=hoops]){background:#081d31a1;backdrop-filter:blur(3px)}
+#playTop{display:flex;width:100%;gap:8px;align-items:center;position:relative;z-index:2}
+#playTop button,#playInfo,#playCard,#shotPanel,#pairBox,#musicBox{border:1px solid #ffffff4f;box-shadow:0 7px 30px #011f3033;background:#0a303ef2;border-radius:22px}
+#playTop button{height:44px;padding:0 16px;font-size:14px}
+#playInfo{margin-right:auto;padding:10px 17px;display:flex;gap:14px;align-items:center;min-height:44px}
+#playSite,#playBest{color:#a7ddd6;font-size:14px}
+#playStatus,#playTitle,#pairHint{color:#ffdf89}
+#playBody{flex:1;min-height:0;width:100%;display:grid;place-items:center;grid-template-rows:1fr;padding-top:10px}
+#playCard{max-width:410px;width:100%;text-align:center;padding:26px;align-self:end;margin-bottom:4dvh}
+#playTitle{font-size:26px}
+#playSub{font-size:15px;line-height:1.7;margin:12px 0}
+#playAction,#shootBall,#playPrompt{font-weight:700;background:#ffdc83;color:#123745;white-space:nowrap}
+#playAction,#shootBall{font-size:18px;width:100%;height:48px;border-radius:24px;margin-top:15px}
+#playPrompt kbd,#playAction kbd,#shootBall kbd{border-color:#1237456e}
+#playStage{height:100%;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+#shotPanel{width:min(420px,100%);padding:16px 22px;text-align:center;align-self:end}
+#shotScale{height:16px;border-radius:10px;background:#ca6552;position:relative;margin:14px 0}
+#shotScale i,#shotScale span,#shotScale em{position:absolute;top:0;bottom:0;background:#45cb9c;left:39%;width:22%}
+#shotScale span{background:#ffd057;left:46.5%;width:7%}
+#shotScale em{background:white;box-shadow:0 0 4px #123;left:0;top:-5px;bottom:-5px;width:5px;translate:-50% 0;border-radius:4px}
+#shootBall{margin-top:0}#shootBall:disabled{opacity:.65}
+#pairBox,#musicBox{width:min(100%,500px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:19px}
+#pairGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:min(100%,62dvh)}
+#pairBox>span{font-size:13px;color:#b4d7d5}
+.tile{aspect-ratio:1;border-radius:14px;border:1px solid #88d2ca8c;background:repeating-linear-gradient(45deg,#246263 0 6px,#286a6a 6px 12px);box-shadow:inset 0 0 0 4px #114249}
+.tile:not(.face):after{content:'贵';font:700 23px serif;color:#dbf6da;border:1px solid #b8debd80;padding:4px 7px;border-radius:6px}
+.tile:not(.face) .seal{display:none}
+.tile.face{background:#fff3d6;box-shadow:none}
+.tile.face .seal{margin:0;width:min(64%,10dvh);height:auto;aspect-ratio:1}
+.tile.face .seal svg{width:58%;height:58%}
+.tile:disabled{background:#b9ebcf;transform:none}
+.tile.chosen{outline:3px solid #ffce67}
+#musicBox{height:min(100%,660px);background:linear-gradient(165deg,#192f50f7,#352a54fa)}
+#musicJudge{color:#ffd883;font-weight:bold;font-size:20px}
+#tracks{display:flex;align-items:stretch;gap:8px;width:100%;flex:1;min-height:0}
+.lane{--note:#5fe2cc;flex:1;position:relative;overflow:hidden;display:block;border-radius:14px;background:linear-gradient(#ffffff03,#ffffff16);border:1px solid #ffffff25;touch-action:manipulation}
+.lane:nth-child(2){--note:#ffcf64}.lane:nth-child(3){--note:#ef9dd2}
+.lane:hover,.lane:active{transform:none}.lane:active{background:#ffffff30}
+.lane span,.lane i,.lane b{position:absolute;left:9%;width:82%;top:80%;height:8%;translate:0 -50%;border-radius:12px;border:2px solid var(--note)}
+.lane i{background:var(--note);height:5.5%;box-shadow:0 0 14px var(--note)}
+.lane b{top:92%;height:auto;border:0;font-size:20px;color:var(--note)}
+.gameRow{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #d9e3db;padding:10px 0;font-size:14px}
+.gameRow small{display:block;margin-top:3px}.gameRow strong{color:#21645c}
+@media(pointer:coarse){#playUI kbd,#playPrompt kbd,#pairBox>span{display:none}}
+@media(max-width:550px),(max-height:500px){
+ #playInfo{flex-direction:column;gap:2px;padding:8px 10px;border-radius:15px;align-items:start}
+ #playSite{font-size:11px}#playStatus,#playTop button{font-size:12px}
+ #playTop{gap:5px}#playTop button{padding:0 10px}
+ #playCard{padding:16px;margin-bottom:0}#playTitle{font-size:21px}#playSub{font-size:14px;margin:8px 0}
+ #pairBox,#musicBox{padding:12px;gap:8px}#pairGrid{gap:6px}
+ #playPrompt{bottom:27%;padding:10px 15px;font-size:14px}
+ body:has(#action:not([hidden])) #playPrompt{bottom:calc(var(--pad-y,65px) + 180px)}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #playUI{padding-top:8px;padding-bottom:9px}
+ #playBody{padding-top:5px}
+ #shotPanel{display:grid;grid-template-columns:1fr 110px;gap:2px 14px;width:420px;padding:8px 14px}
+ #shotScale{margin:6px 0;height:10px}#shotHint{font-size:13px}
+ #shootBall{grid-row:1/3;grid-column:2;height:43px}
+ #pairGrid{width:min(100%,68dvh)}
+ #pairBox>span{display:none}
+ #musicJudge{font-size:14px}
+ #playPrompt{bottom:9%}body:has(#action:not([hidden])) #playPrompt{bottom:24%}
+}
+/* Mobile controls share a thumb height, with a separate margin for action panels. */
+@media (pointer:coarse),(max-width:740px){
+ body{
+  --cutout-left:env(safe-area-inset-left,0px);
+  --cutout-right:env(safe-area-inset-right,0px);
+  --cutout-top:env(safe-area-inset-top,0px);
+  --cutout-bottom:env(safe-area-inset-bottom,0px);
+  --edge:max(clamp(40px,6.5dvh,68px),calc(var(--cutout-bottom) + 20px));
+  --thumb:max(clamp(80px,13dvh,142px),calc(var(--cutout-bottom) + 52px));
+  --side:clamp(30px,9vw,70px);
+  --right-hand:max(var(--side),calc(var(--cutout-right) + 22px));
+  --pad-y:var(--thumb);
+  --pad-x:max(clamp(40px,13vw,96px),calc(var(--cutout-left) + 25px));
+  --context:calc(var(--thumb) + 123px)
+ }
+ #stick{left:var(--pad-x);touch-action:none}
+ body:not(.shooting) #stick{bottom:var(--thumb)}
+ body:not(.flying) #sprint{right:var(--right-hand);bottom:calc(var(--thumb) + 24px);width:60px;height:60px}
+ .flying:not(.shooting) #lift{right:var(--right-hand);bottom:var(--thumb)}
+ .flying #sprint{right:calc(var(--right-hand) + 65px);bottom:var(--thumb)}
+ .flying #instrument{top:auto;bottom:calc(var(--thumb) + 132px)}
+ #doorHint,#goRoom,#action,#racePrompt,#fishPrompt,#playPrompt{top:auto;bottom:var(--context);min-height:44px}
+ body:has(#action:not([hidden])) :is(#playPrompt,#goRoom,#racePrompt,#fishPrompt){bottom:calc(var(--context) + 52px)}
+ #fishUI,#playUI,#raceUI{
+  padding-bottom:var(--edge);
+  padding-left:max(15px,calc(var(--cutout-left) + 10px));
+  padding-right:max(15px,calc(var(--cutout-right) + 10px));
+  padding-top:max(14px,calc(var(--cutout-top) + 6px))
+ }
+ #raceUI{padding-bottom:var(--thumb)}
+ #raceKeys{padding:0 clamp(5px,3vw,28px);gap:10px}
+ #raceKeys button{min-width:60px;min-height:58px}
+ #playCard{margin-bottom:0}
+ #raceTop button,#playTop button,#fishExit{min-height:44px}
+ .observing #viewInfo{bottom:var(--edge);max-width:calc(100% - var(--cutout-left) - var(--cutout-right) - 20px)}
+ #viewInfo button{min-height:38px}
+ #startMenu{--bottom:var(--edge);--top:max(4.4dvh,calc(var(--cutout-top) + 5px))}
+ #overlay:not(.expanded) article{max-height:calc(100dvh - max(12px,var(--cutout-top)) - var(--edge));overscroll-behavior:contain}
+ #overlay:not(.expanded),#overlay.atlas:not(.expanded){padding-top:max(10px,var(--cutout-top));padding-bottom:var(--edge);padding-left:max(10px,var(--cutout-left));padding-right:max(10px,var(--cutout-right))}
+ #overlay.expanded article{padding:max(10px,var(--cutout-top)) max(10px,var(--cutout-right)) max(12px,var(--cutout-bottom)) max(10px,var(--cutout-left))}
+ #climate{padding-bottom:max(15px,calc(var(--cutout-bottom) + 8px))}
+ #tools button{min-width:39px;height:39px}
+ #close,#climate #clClose{width:38px;height:38px}
+ button{touch-action:manipulation}
+}
+@media (pointer:coarse) and (orientation:portrait),(max-width:740px) and (orientation:portrait){
+ body{--top-shift:max(0px,calc(var(--cutout-top) - 8px))}
+ header,#tools,#mini,#tour,#perspective,#role,#launch,#overview,#flightMenu,#funButton{margin-top:var(--top-shift)}
+ body:not(.opening) #climate{margin-top:var(--top-shift);max-height:calc(100dvh - 76px - var(--top-shift))}
+ #proCamera{--head:calc(52px + var(--cutout-top));--dock:calc(204px + var(--edge))}
+ #camTop{padding-top:var(--cutout-top)}
+ #camDock{flex-direction:column;justify-content:flex-start;gap:4px;padding:6px 12px var(--edge)}
+ #camControl{width:min(100%,530px);height:128px}
+ #camCapture{width:min(100%,530px);position:relative}
+ #camSize{position:absolute;right:4%}
+ #camShutter{height:60px;width:60px}
+ .shooting #stick,.shooting #lift{bottom:calc(224px + var(--edge))}
+ .shooting #lift{right:var(--right-hand)}
+ #fishDock{margin-bottom:clamp(0px,calc(9dvh - 54px),30px)}
+}
+@media (max-width:360px) and (orientation:portrait){
+ #tools button{min-width:36px}
+ #raceKeys{gap:8px;padding:0 4px}
+ #raceKeys button{width:56px;min-width:56px}
+ #playTop button,#raceTop button{padding-inline:9px}
+ #playInfo,#raceScore{padding-inline:9px}
+ #mini{width:82px}#funButton{top:179px}
+ #camSize{right:0;font-size:10px}
+ #camStops{gap:0}
+}
+@media (pointer:coarse) and (max-height:490px) and (orientation:landscape),(max-width:740px) and (max-height:490px) and (orientation:landscape){
+ body{
+  --edge:max(clamp(30px,10dvh,46px),calc(var(--cutout-bottom) + 14px));
+  --thumb:max(clamp(51px,16dvh,79px),calc(var(--cutout-bottom) + 28px));
+  --context:var(--thumb);
+  --pad-x:max(clamp(48px,10.5vw,104px),calc(var(--cutout-left) + 26px));
+  --side:clamp(32px,6.9vw,78px)
+ }
+ #startMenu{--bottom:max(24px,calc(var(--cutout-bottom) + 6px))}
+ header,#mini,#funButton{margin-left:var(--cutout-left)}
+ #tools,#tour,#perspective,#overview,#launch,#role,#flightMenu{margin-right:var(--cutout-right)}
+ .flying #sprint{right:calc(var(--right-hand) + 55px)}
+ .flying #instrument{bottom:var(--edge)}
+ body:not(.flying) #sprint{height:54px;width:54px;bottom:calc(var(--thumb) + 16px)}
+ #raceKeys{padding:0 clamp(28px,6vw,75px)}
+ #raceUI:not([data-mode=run]){padding-bottom:var(--edge)}
+ #raceCard,#playCard{padding:10px 16px}
+ #playSub{margin:5px 0;font-size:13px}
+ #playAction,#raceStart{height:43px;margin-top:8px}
+ #camDock{padding-bottom:var(--edge);gap:8px}
+ #camTop{padding-left:max(10px,var(--cutout-left));padding-right:max(10px,var(--cutout-right))}
+ #camDock,#camStage{margin-right:var(--cutout-right)}
+ .shooting #lift{bottom:var(--thumb);margin-right:var(--cutout-right)}
+ .shooting #stick{bottom:var(--thumb);left:min(var(--pad-x),max(40px,100vw - 420px))}
+ .observing #viewInfo{left:calc(50% + (var(--cutout-left) - var(--cutout-right))/2)}
+ #fishDock{padding:9px 12px}
+ #overlay:not(.expanded){padding-top:8px}
+ body:not(.opening) #climate{right:calc(10px + var(--cutout-right))}
+ #climate{max-width:calc(100vw - var(--cutout-left) - var(--cutout-right) - 20px)}
+}
+@media (pointer:coarse) and (min-width:851px) and (min-height:491px){
+ #role{top:312px;right:32px}
+ :is(#tour,#overview,#perspective) kbd{display:none}
+}
+@media (pointer:coarse) and (orientation:landscape) and (min-height:491px) and (min-width:621px){
+ #proCamera{--dock:calc(155px + var(--edge))}
+ #camDock{padding-bottom:var(--edge)}
+ .shooting #lift,.shooting #stick{bottom:calc(175px + var(--edge))}
+ .shooting #lift{right:var(--right-hand)}
+}
+/* On a short landscape screen the controls sit to the right of the playfield. */
+#playStage{container-type:size}
+#playUI:is([data-game=keeper],[data-game=rally],[data-game=lunch],[data-game=change],[data-game=puzzle]) #playCard{align-self:center;margin-bottom:0}
+.challenge{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;width:min(100%,620px,calc(150cqh - 226px));gap:16px;padding:17px;border-radius:26px;background:linear-gradient(150deg,#174957,#082938 85%);border:1px solid #ffffff5c;box-shadow:0 15px 48px #03172255;touch-action:none}
+.challenge .surface{width:100%;container-type:inline-size;overflow:hidden;border-radius:15px;box-shadow:0 1px 3px #011b3140}
+.challenge svg.arena{width:100%;height:auto;display:block}
+#tennis{cursor:ew-resize}
+.challenge .console{display:grid;gap:14px;text-align:center}
+.challengeHint{color:#ffdc83;font-size:clamp(14px,2.4cqh,19px);line-height:1.35}
+.challengeKeys{display:flex;justify-content:center;gap:10px}
+.challengeKeys button{flex:1;min-width:0;min-height:54px;border-radius:15px;color:#0a3841;background:#e2f5e8;box-shadow:inset 0 -4px 0 #09282f22;font-size:18px;font-weight:700;touch-action:none}
+.challengeKeys button:active,.challengeKeys button[aria-pressed=true]{background:#ffdf89}
+.challengeKeys button kbd{border-color:#124c5166}
+#batRight svg{rotate:180deg}
+#playUI[data-game=keeper] [data-pick="1"]{background:#ffdf89}
+.ticket{display:grid;grid-template-rows:auto 1fr auto;align-items:center;color:#233f40;background:linear-gradient(120deg,#fffcf0,#ffefce);aspect-ratio:1.58;padding:5cqw 4cqw 4cqw;gap:2cqw;text-align:center}
+.slip{display:flex;align-items:center;justify-content:space-between;font-size:clamp(14px,4.4cqw,26px);padding-bottom:3cqw;border-bottom:2px dashed #d2bfa0}
+.slip strong{font:800 4.5cqw/1 Arial;color:#bf5639;letter-spacing:.04em}
+.ticket small{color:#685f4c;font-size:clamp(12px,3.8cqw,18px)}
+#dishes,#checkout{display:flex;align-items:center;justify-content:space-evenly;gap:1cqw}
+#dishes>div{border:2px solid transparent;display:grid;justify-items:center;align-content:center;gap:1cqw;flex:1;max-width:23cqw;background:#ffffff80;border-radius:3cqw;padding:2cqw 0;font-size:clamp(12px,3.8cqw,20px);position:relative;font-weight:600}
+#dishes svg{width:14cqw;height:14cqw}
+#dishes .needed{border-color:#ad541b;background:#ffdd91}
+#dishes .served{opacity:.68;background:#b1e3be}
+#dishes .served:after{content:'✓';position:absolute;right:-1cqw;top:-2cqw;color:white;background:#06604c;font-weight:900;border-radius:50%;width:6cqw;line-height:6cqw}
+#checkout>div{flex:1;display:grid;gap:1cqw;font-size:clamp(13px,4cqw,23px)}
+#checkout>div+div{border-left:1px solid #d5c9b3}
+#checkout b{font:800 9cqw/1.1 Arial;font-variant-numeric:tabular-nums;color:#0c6157}
+#checkout div:last-child b{color:#be5536}
+[data-game=lunch] .challengeKeys button{position:relative;flex-direction:column;gap:2px;font-size:16px;padding:7px 0 10px}
+[data-game=lunch] .challengeKeys svg{width:clamp(31px,8cqw,48px);height:clamp(31px,8cqw,48px)}
+[data-game=lunch] .challengeKeys kbd{position:absolute;left:5px;top:5px;font-size:11px}
+[data-game=lunch] .challengeKeys button:nth-child(2),[data-game=change] .challengeKeys button:nth-child(2){background:#ffe5a0}
+[data-game=lunch] .challengeKeys button:nth-child(3),[data-game=change] .challengeKeys button:nth-child(3){background:#b3e4bd}
+[data-game=lunch] .challengeKeys button:nth-child(4),[data-game=change] .challengeKeys button:nth-child(4){background:#ffbfa2}
+#postcard{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);aspect-ratio:16/9;background:#0e3744}
+#postcard button{display:block;background-image:var(--photo);background-size:300% 300%;position:relative;box-shadow:inset 0 0 0 1.5px #0e3744;transform:none}
+#postcard .cursor{outline:2px dashed white;outline-offset:-5px}
+#postcard .placed:after{content:'✓';position:absolute;top:6%;right:5%;color:white;font-weight:700;background:#0b705c;border:1px solid #fff9;border-radius:50%;width:1.4em;line-height:1.4em}
+#postcard .marked{box-shadow:inset 0 0 0 5px #ffd65f;outline:none;filter:brightness(1.15)}
+#postcard:is(.original,.solved) button{box-shadow:none;outline:none;filter:none;cursor:default}
+#postcard:is(.original,.solved) button:after{display:none}
+#previewPhoto{max-width:235px}
+@media (pointer:coarse){#postcard .cursor{outline:none}}
+@container (max-width:480px){
+ .challenge{padding:10px;gap:12px;border-radius:20px}
+ .challengeKeys{gap:6px}.challengeKeys button{font-size:16px;gap:4px}
+ .challenge .console{gap:10px}
+ .challengeKeys kbd{display:none}
+}
+@container (max-height:405px) and (min-width:440px){
+ .challenge{width:min(100%,calc(150cqh + 165px));grid-template-columns:minmax(0,1fr) clamp(150px,30cqw,202px);padding:8px;gap:12px;border-radius:17px}
+ .challenge .console{gap:7px}.challengeHint{font-size:13px}
+ .challengeKeys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .challengeKeys button{min-height:44px;font-size:15px;gap:3px;border-radius:11px}
+ .challengeKeys kbd{display:none}
+ [data-game=keeper] .challengeKeys,#playUI[data-game=puzzle] .challengeKeys{grid-template-columns:1fr}
+ [data-game=lunch] .challengeKeys button{padding:4px 0 6px;font-size:13px}
+ [data-game=lunch] .challengeKeys svg{width:28px;height:28px}
+}
+@media(max-width:365px){#playTop button{padding-inline:7px}#playTop{gap:4px}#playInfo{padding-inline:7px}#playStatus{font-size:11px}}
 </style>
 <body class="opening">
 <main id="startMenu" aria-label="云上贵财主菜单">
@@ -419,7 +789,7 @@ body.opening{background:#0c2223}
  </nav>
  <div class="menuFoot">
   <button id="guide" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21M12 6V21"/></svg>漫游指南</button>
-  <button id="version" disabled>版本信息 <span>v0.1.4</span></button>
+  <button id="version" disabled>版本信息 <span>v0.1.5</span><small class="byline">制作人 <b lang="en">Star Yang</b></small></button>
  </div>
  <div class="stageSwitch">
   <button id="stagePrev" aria-label="上一处背景" disabled><svg viewBox="0 0 20 20"><path d="M12 4L6 10 12 16"/></svg></button>
@@ -429,7 +799,7 @@ body.opening{background:#0c2223}
 </main>
 <canvas id="view"></canvas><div class="shade"></div>
 <header><h1><img alt="贵州财经大学校徽" draggable="false" src="data:image/png;base64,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">云上贵财</h1><div id="here"></div></header>
-<div id="tools"><button id="clock" title="季节、天气和时间 (T)" aria-expanded="false" aria-controls="climate"></button><button id="photo" title="专业相机 (O) · 快拍 (P)" aria-label="专业相机"></button><button id="help" title="操作帮助 (H)" aria-label="操作帮助"></button></div>
+<div id="tools"><button id="clock" title="季节、天气和时间 (T)" aria-expanded="false" aria-controls="climate"></button><button id="photo" title="专业相机 (O) · 快拍 (P)" aria-label="专业相机"></button><button id="gameSettings" title="游戏设置 (Esc)" aria-label="游戏设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2h4l.6 2.7 2.2 1.2 2.6-.8 2 3.5-2 1.9v3l2 1.9-2 3.5-2.6-.8-2.2 1.2L14 22h-4l-.6-2.7-2.2-1.2-2.6.8-2-3.5 2-1.9v-3l-2-1.9 2-3.5 2.6.8 2.2-1.2Z"/><circle cx="12" cy="12" r="3.4"/></svg></button></div>
 <section id="climate" aria-label="四季与天气" hidden>
 <div class="line"><strong>四季与天气</strong><button id="clClose" aria-label="收起"></button></div>
 <div><div class="line caption">季节<label><input id="cycle" type="checkbox">每天换季</label></div>
@@ -480,4 +850,36 @@ body.opening{background:#0c2223}
  </div>
 </section>
 <div id="overlay" hidden><article role="dialog" aria-modal="true" aria-labelledby="title"><div><h2 id="title"></h2><button id="close" aria-label="关闭"></button></div><div id="content"></div></article></div>
-<script src="./game.js?v=0.1.4" defer onerror="document.getElementById('resource').textContent='加载失败，请刷新重试'"></script></body></html>
+<button id="fishPrompt" hidden><kbd>E</kbd>鼎新湖钓鱼</button>
+<section id="fishUI" hidden aria-label="鼎新湖钓鱼">
+ <div id="fishTop">
+  <div id="fishPlace"><b><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 9Q9 10 12 15Q21 4 30 16Q21 28 12 17Q9 22 3 23L6 16Z"/><circle cx="24" cy="15" r=".8"/><path d="M18 12Q15 16 18 20"/></svg>鼎新湖 <span id="fishSpot"></span></b><div id="fishRecord"></div></div>
+  <button id="fishExit"><kbd>Esc</kbd>结束钓鱼</button>
+ </div>
+ <div id="fishDock">
+  <div role="status"><div id="fishStatus"></div><div id="fishHint"></div></div>
+  <button id="fishAction"><kbd>E</kbd><span id="fishLabel"></span></button>
+  <div id="fishMeter"></div>
+ </div>
+</section>
+<button id="racePrompt" hidden><kbd>E</kbd>参加追星跑</button>
+<button id="funButton" hidden><span id="funLabel"></span><kbd>K</kbd></button>
+<section id="raceUI" hidden aria-label="北区体育场追星跑">
+ <div id="raceTop"><div id="raceScore"><span id="raceTime"></span><span id="raceStars"></span><div id="raceBar"></div></div>
+ <button id="racePause">暂停</button><button id="raceExit">退出<kbd>Esc</kbd></button></div>
+ <div id="raceCue" role="status"></div>
+ <div id="raceCard"><b id="raceTitle"></b><div id="raceTip"></div><div id="raceBest"></div><button id="raceStart"><kbd>E</kbd><span id="raceStartLabel"></span></button></div>
+ <div id="raceKeys" hidden><button id="raceLeft" aria-label="向左换道">←<kbd>A</kbd></button><button id="raceRight" aria-label="向右换道">→<kbd>D</kbd></button><button id="raceUp">跳跃<kbd>E</kbd></button></div>
+</section>
+<button id="playPrompt" hidden><kbd>E</kbd><span id="playName"></span></button>
+<section id="playUI" aria-label="校园挑战" hidden>
+ <div id="playTop">
+  <div id="playInfo"><span id="playSite"></span><b id="playStatus"></b></div>
+  <button id="playMute">静音</button><button id="playPause">暂停</button><button id="playExit">退出<kbd>Esc</kbd></button>
+ </div>
+ <div id="playBody">
+  <div id="playCard"><b id="playTitle"></b><div id="playSub"></div><div id="playBest"></div><button id="playAction"><kbd>E</kbd><span id="playLabel"></span></button></div>
+  <div id="playStage" hidden></div>
+ </div>
+</section>
+<script src="./game.js?v=0.1.5" defer onerror="document.getElementById('resource').textContent='加载失败，请刷新重试'"></script></body></html>
