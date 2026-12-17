@@ -1,5 +1,21 @@
 # 云上贵财更新记录
 
+## v0.1.6 · 走进教室
+
+2026 年 12 月 17 日
+
+[进入云上贵财](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6) · [博学楼三楼教室](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#classroom) · [笃行楼 A 五楼机房](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#lab-a) · [笃行楼 B 五楼机房](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#lab-b)
+
+走到博学楼或笃行楼 A、B 附近，按 E 或点击提示进入教室。室内默认使用第一人称，靠近前门或后门即可返回校园。
+
+- 博学楼三楼新增多媒体教室。课桌上摆着《传播学教程》，讲台旁可以看到黑板和电子钟。可切换灯光、升降投影幕。
+- 笃行楼 A、B 五楼新增环形机房。进门登上弧形台阶，沿四层椭圆形机位走向中央讲台。可切换灯光和显示器。
+- 加入原创背景音乐《花溪课间》，更新校园景观和无人机跟踪功能。
+
+下载并解压 `yunshang-guicai-0.1.6.zip`，在解压目录运行 `python3 -m http.server 8000 --bind 127.0.0.1`，用支持 WebGL 2 的浏览器打开[本地校园](http://127.0.0.1:8000/)。
+
+制作人 Star Yang。本项目为非官方校园漫游游戏。
+
 ## v0.1.5 · 校园小游戏与自动存档
 
 2026 年 12 月 16 日
