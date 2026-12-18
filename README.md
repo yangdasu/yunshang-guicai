@@ -1,14 +1,24 @@
 # 云上贵财 · 贵州财经大学花溪校区
 
-**[进入 3D 校园](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6)**　·　[v0.1.6 更新明细](CHANGELOG.md)　·　[操作指南](#操作指南)　·　[反馈地图问题](https://github.com/yangdasu/yunshang-guicai/issues/new)
+**[进入 3D 校园](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7)**　·　[v0.1.7 更新明细](CHANGELOG.md)　·　[操作指南](#操作指南)　·　[反馈地图问题](https://github.com/yangdasu/yunshang-guicai/issues/new)
 
 《云上贵财》是一款非官方的贵州财经大学花溪校区漫游游戏。推开丹桂苑四栋的宿舍门，去九曲桥看湖面，或从东区大台阶回望教学楼。手机和电脑浏览器都能游玩。
 
-[![云上贵财开始菜单，奶娃站在夜色中的西大门前](docs/menu016.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6)
+[![云上贵财开始菜单](docs/menu017.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7)
 
-## v0.1.6 · 走进教室
+## v0.1.7 · 校园骑行与图书馆喷水池
 
-[进入云上贵财](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6) · [博学楼三楼教室](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#classroom) · [笃行楼 A 五楼证劵仿真实验室](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6-lab1#lab-a) · [笃行楼 B 五楼证劵仿真实验室](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6-lab1#lab-b)
+[进入云上贵财](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7) · [从西大门骑车出发](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#cycling) · [看图书馆喷水池](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#fountain)
+
+- **校园骑行**　在室外按 `V` 或点无人机下方的载具按钮，选择小黄、小蓝或步行。按 `C` 切到第一人称，车把随转向摆动，仪表显示实时时速。骑行时支架收起，双手跟随握把，前后轮贴合坡道。
+- **图书馆喷水池**　修复地面遮住圆池的问题，重建中央石台、环形喷泉、长渠和临湖跌水。按 `F` 切换俯瞰，点「到池边」开始步行。
+- **漫游操作**　按 `R` 进入或退出建筑巡游。打开设置，点「切换角色」选择奶娃、工作奶娃或豆姐。更新校园道路，步行和无人机飞行速度提高 20%。
+
+![小黄第一人称骑行](docs/ride017.jpg)
+
+## 走进教室
+
+[进入云上贵财](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7) · [博学楼三楼教室](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#classroom) · [笃行楼 A 五楼证劵仿真实验室](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#lab-a) · [笃行楼 B 五楼证劵仿真实验室](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#lab-b)
 
 走到博学楼或笃行楼 A、B 附近，按 E 或点击提示进入教室。室内默认使用第一人称，靠近前门或后门即可返回校园。
 
@@ -24,35 +34,35 @@
 
 | 地点 | 游戏 | 地点 | 游戏 |
 | --- | --- | --- | --- |
-| [九曲桥、湖心亭](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-80) | 鼎新湖钓鱼 | [南区体育场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-66) | 点球守门 |
-| [北区体育场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-21) | 追星跑 | [东区运动场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-17) | 网球接力 |
-| [篮球场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-33) | 定点投篮 | [桂香园](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-32) | 午餐快手 |
-| [逸夫艺术楼](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-37) | 花溪节拍 | [文渊楼](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-5) | 找零达人 |
-| [图书馆](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-47) | 校园翻翻乐 | [学生活动中心](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-39) | 校园拼图 |
+| [九曲桥、湖心亭](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-80) | 鼎新湖钓鱼 | [南区体育场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-66) | 点球守门 |
+| [北区体育场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-21) | 追星跑 | [东区运动场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-17) | 网球接力 |
+| [篮球场](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-33) | 定点投篮 | [桂香园](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-32) | 午餐快手 |
+| [逸夫艺术楼](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-37) | 花溪节拍 | [文渊楼](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-5) | 找零达人 |
+| [图书馆](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-47) | 校园翻翻乐 | [学生活动中心](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-39) | 校园拼图 |
 
 ## 从丹桂苑四栋出发
 
 第一次选择「单人漫游」时，你会站在三楼宿舍阳台上。向右看是北区体育场，左边的推拉门通往书桌与床铺。按住 W 或向前推摇杆，沿过道走到宿舍门口。下次打开时，选择「继续漫游」即可回到上次的位置。
 
-[![三楼阳台上的第一人称视角，左侧是宿舍，右侧是栏杆和校园](docs/balcony014.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6)
+[![三楼阳台上的第一人称视角，左侧是宿舍，右侧是栏杆和校园](docs/balcony014.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7)
 
 - **出门**　用 `↑` `↓` 选择西大门或宿舍楼下，按 `E` 确认。手机直接点选。出门后自动切换第三人称。
-- **回房**　在[丹桂苑四栋楼下](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#site-23)按 `E` 或点击「回宿舍 · 三楼」。地图搜索 `23` 也能到达楼下。
+- **回房**　在[丹桂苑四栋楼下](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#site-23)按 `E` 或点击「回宿舍 · 三楼」。地图搜索 `23` 也能到达楼下。
 - **看建筑介绍**　走近西区图书馆、综合体育馆或北区体育场入口，按屏幕提示键或点击按钮查看建筑资料。
 
-[查看更新明细](CHANGELOG.md) · [下载 v0.1.6](https://github.com/yangdasu/yunshang-guicai/releases/tag/v0.1.6)
+[查看更新明细](CHANGELOG.md) · [下载 v0.1.7](https://github.com/yangdasu/yunshang-guicai/releases/tag/v0.1.7)
 
 ## 校园全景与进学楼
 
-出门后按 `G` 查看全校地形，最多放大 24 倍。地图支持 16 倍缩放。选择西区 53 号可到进学楼前，也可以[从空中看进学楼](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#jinxue)。
+出门后按 `G` 查看全校地形，最多放大 24 倍。地图支持 16 倍缩放。选择西区 53 号可到进学楼前，也可以[从空中看进学楼](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#jinxue)。
 
 ![进学楼的弧形屋顶、低连廊与玻璃雨棚](docs/jinxue.jpg)
 
 ## 西大门校名石
 
-面朝西大门，顺着右侧门廊走到尽头，就能看到刻有「贵州财经大学」的校名石。按 `X` 或在「建筑巡游」中选西大门，点「校名石」就能[近看六个红字](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#stone)。题字取自校门实拍，石材轮廓和灯具尺寸依据照片估算。
+面朝西大门，顺着右侧门廊走到尽头，就能看到刻有「贵州财经大学」的校名石。按 `X` 或在「建筑巡游」中选西大门，点「校名石」就能[近看六个红字](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#stone)。题字取自校门实拍，石材轮廓和灯具尺寸依据照片估算。
 
-[![游戏里的西大门校名石与六盏地灯](docs/stone.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.6#stone)
+[![游戏里的西大门校名石与六盏地灯](docs/stone.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.7#stone)
 
 ## 四季漫游 · 60 秒竖屏宣传片
 
@@ -62,7 +72,7 @@
 
 ## 角色与专业相机
 
-默认角色是奶娃。点「角色」或按 `R`，可换成工作奶娃或豆姐。浏览器会记住你的选择。
+默认角色是奶娃。在设置里点「切换角色」，可换成工作奶娃或豆姐。浏览器会记住你的选择。
 
 ![奶娃、工作奶娃和豆姐的游戏内预览](docs/roles.jpg)
 
@@ -88,8 +98,8 @@
 | 宿舍出门选择、确认 | `↑` `↓`、`E` |
 | 地图搜索、现场互动、查看设置 | M、E、Esc |
 | 多个提示同时出现时 | E 游玩、K 盖章、I 查看建筑介绍 |
-| 切换角色、切换第一与第三人称 | `R`、`C` |
-| 建筑巡游、西大门、全校地形 | `V`、`X`、`G` |
+| 切换载具、切换第一与第三人称 | `V`、`C` |
+| 建筑巡游、西大门、全校地形 | `R`、`X`、`G` |
 | 地形与地图缩放、平移、复位 | 滚轮或 `+` / `-`、拖动、`0` |
 | 全景旋转、切换俯视 | 按住 `Shift` 拖动、`F` |
 | 无人机起飞或返回 | `B` |
