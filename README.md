@@ -4,6 +4,12 @@
 
 《云上贵财》是一款非官方的贵州财经大学花溪校区漫游游戏。推开丹桂苑四栋的宿舍门，去九曲桥看湖面，或从东区大台阶回望教学楼。手机和电脑浏览器都能游玩。
 
+**转载请注明出处**　分享游戏截图、录屏或引用项目内容时，请保留作品名、制作人和原仓库链接。可直接复制下方署名。
+
+> 来源：《云上贵财》｜制作人：Star Yang｜项目原址：<https://github.com/yangdasu/yunshang-guicai>
+
+[在线漫游](https://yangdasu.github.io/yunshang-guicai/) · [项目资料与素材出处](#项目资料与素材出处)
+
 [![云上贵财开始菜单](docs/menu018.jpg)](https://yangdasu.github.io/yunshang-guicai/?v=0.1.8)
 
 ## v0.1.8 · 校园围墙与西侧石廊
@@ -38,7 +44,7 @@
 
 ## 校园小游戏与自动存档
 
-出门后按 M 或点小地图，选「游戏」或搜游戏名，前往场地后按 E 或点屏幕提示。漫游中按 Esc 或点齿轮，可以打开「我的记录」查看成绩、集章册和鱼图鉴。进度保存在当前浏览器。制作人 **Star Yang**。
+出门后按 M 或点小地图，选「游戏」或搜游戏名，前往场地后按 E 或点屏幕提示。漫游中按 Esc 或点齿轮，可以打开「我的记录」查看成绩、集章册和鱼图鉴。进度保存在当前浏览器。
 
 ![五项校园挑战和地图筛选](docs/games015.jpg)
 
@@ -127,6 +133,21 @@
 
 本项目使用 Three.js 和 WebGL 2 渲染，通过 GitHub Pages 发布。仓库内是可直接运行的网页和贴图。下载后，在仓库根目录运行 `python3 -m http.server 8000 --bind 127.0.0.1`，用支持 WebGL 2 的浏览器打开 [本地页面](http://127.0.0.1:8000/)。
 
-楼名、编号和建筑外观参考[贵州财经大学本科招生网](https://zsw.gufe.edu.cn/)和[学校相册](https://www.gufe.edu.cn/info/1179/2046.htm)。地形和卫星图层使用经过处理的 Copernicus DEM（2021）及 Sentinel-2（2026）数据，部分天空与材质来自 [Poly Haven](https://polyhaven.com/)。建筑以外景为主，坡度、道路和入口经过简化，请以校园现场标识为准。
+建筑以外景为主，坡度、道路和入口经过简化，实际通行请以校园现场标识为准。如果你发现某条路、某栋楼或某段台阶与实际不符，欢迎[提交问题](https://github.com/yangdasu/yunshang-guicai/issues/new)，写下地点、面朝的方向和看到的差异。
 
-如果你发现某条路、某栋楼或某段台阶与实际不符，欢迎[提交问题](https://github.com/yangdasu/yunshang-guicai/issues/new)，写下地点、面朝的方向和看到的差异。
+## 项目资料与素材出处
+
+| 用途 | 出处 |
+| --- | --- |
+| 校园布局、楼名与编号 | 贵州财经大学本科招生网[校园平面图](https://zsw.gufe.edu.cn/xxgk/pmdt.htm)（2026 年 5 月 15 日） |
+| 建筑外观和校园实景 | 贵州财经大学[学校相册](https://www.gufe.edu.cn/info/1179/2046.htm)、[校园全景](https://www.vrqjcs.com/p/6d2644a7b3d54513)及项目收集的实拍与航拍资料 |
+| 东区建筑、场地标高与规划变化 | 贵阳市自然资源和规划局[2022 年扩建项目批前公示](https://zyghj.guiyang.gov.cn/newsite/zwgk/zdlyxxgk/pqgs/202206/t20220616_74974954.html)和[2025 年规划许可变更批前公示](https://zyghj.guiyang.gov.cn/newsite/zwgk/zdlyxxgk/pqgs/202505/t20250522_87907930.html) |
+| 道路与边界核对 | [高德地图](https://www.amap.com/)、[Esri World Imagery / Vantor](https://www.arcgis.com/apps/mapviewer/index.html?basemap=satellite&center=106.6485,26.382&level=16) 及人工标注。Esri 影像仅用于目视比对 |
+| 建筑介绍 | 贵州财经大学[图书馆简介](https://library.gufe.edu.cn/info/1041/1131.htm)、[体育场馆简介](https://tgb.gufe.edu.cn/info/1006/1132.htm)及[2022 年 7 月大事记](https://www.gufe.edu.cn/info/1299/9487.htm) |
+| 地形与卫星图层 | [Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/) 的 N26E106 分幅用于估算地形。卫星图层由 [Sentinel-2A 真彩色影像](https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/R/XQ/2026/12/S2A_48RXQ_20261205_0_L2A/TCI.tif)（2026 年 12 月 5 日）裁切、重投影和重采样生成 |
+| 美术与贴图 | 部分环境素材来自 [Poly Haven](https://polyhaven.com/)。v0.1.8 的天空、砖墙、铺地、积雪和树叶贴图由《贵州民族大学·贵山初雪》工程中的素材加工而成 |
+| 渲染与界面图标 | [Three.js](https://github.com/mrdoob/three.js/tree/r169) 和 [Lucide](https://lucide.dev/) |
+
+Contains modified Copernicus DEM data (2021). © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA. All rights reserved. [数据及许可说明](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)
+
+Contains modified Copernicus Sentinel data (2026).
